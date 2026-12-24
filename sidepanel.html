@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blitz Scrimmage</title>
+<link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+<header>
+  <div class="stat"><span>Credits</span><b id="credits">0</b></div>
+  <div class="stat"><span>Power</span><b id="power">0</b></div>
+  <div class="stat"><span>Units</span><b id="units">0</b></div>
+  <div class="stat clock"><span>Time left</span><b id="clock">0:00</b></div>
+  <button id="pause" class="tool">Pause</button>
+  <button id="popout" class="tool" title="Open in its own window">Pop out</button>
+</header>
+<main>
+  <canvas id="field" aria-label="Battlefield"></canvas>
+  <p id="note" role="status"></p>
+  <section id="overlay"></section>
+</main>
+<footer>
+  <div id="bar">
+    <button data-tab="build" class="tab">Build</button>
+    <button data-tab="units" class="tab">Units</button>
+    <button id="army">Select army</button>
+    <button id="strike">Skyfall</button>
+  </div>
+  <div id="selection"><span id="selname"></span><button id="repair">Repair</button><button id="sell">Sell</button></div>
+  <div id="cards"></div>
+</footer>
+<script src="game.js"></script>
+<script src="blitz-session.js"></script>
+<script src="sidepanel.js"></script>
+</body>
+</html>

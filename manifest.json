@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Blitz Scrimmage",
+  "version": "1.1.0",
+  "description": "A quick real-time strategy skirmish in your side panel. Build a base, raise an army and beat the AI before the clock runs out.",
+  "author": "Ethos Creative Works",
+  "minimum_chrome_version": "116",
+  "permissions": ["storage", "sidePanel"],
+  "background": { "service_worker": "background.js" },
+  "side_panel": { "default_path": "sidepanel.html" },
+  "action": {
+    "default_title": "Open Blitz Scrimmage",
+    "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+  },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+}
